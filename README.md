@@ -9,6 +9,8 @@ A **strictly-local, organization-safe** instruction, skill, and anti-drift state
 
 Drop it into any personal or shared organization repository with **one command**—zero `.gitignore` edits, zero tracked team-file changes, and hard `pre-commit` + `pre-push` anti-leak guards.
 
+It **automatically detects your stack and installs only curated, best-in-class skills** for each field (UI/design, React/Vue, backend/Supabase, mobile, security, testing)—fresh from upstream GitHub first, with bundled offline fallbacks, and zero bloat.
+
 ---
 
 ## One-Line Install (Run Inside Your Project Root)
@@ -146,14 +148,16 @@ agentkit/
 
 ---
 
-## Included Lean 2026 Skills (17 Bundled)
+## Curated, Best-in-Class Skills (Auto-Installed by Stack)
 
-| Category | Install Rule | Skills |
+AgentKit doesn't dump generic prompts—it **cherry-picks top-tier, domain-specific skills** for the exact stack it detects (17 bundled offline fallbacks, refreshed fresh-first from upstream GitHub) and prunes everything you don't need:
+
+| Field / Category | Install Rule | Curated Skills |
 | :--- | :--- | :--- |
-| **Core** | Always installed | `verification-before-completion`, `planning-with-files`, `tdd`, `grill-me`, `find-skills` |
-| **Web / UI** | Detected web stack | `frontend-design`, `web-design-guidelines`, `agent-browser` |
+| **Core Engineering** | Always installed | `verification-before-completion`, `planning-with-files`, `tdd`, `grill-me`, `find-skills` |
+| **Web / UI & Browser** | Detected web stack | `frontend-design`, `web-design-guidelines`, `agent-browser` |
 | **Framework-Specific** | React/Next or Vue/Nuxt only | `react-best-practices`, `antfu-skills` |
-| **Backend / Security** | Detected backend / Supabase | `differential-review`, `supabase`, `supabase-postgres-best-practices` |
+| **Backend / DB / Security** | Detected backend / Supabase | `differential-review`, `supabase`, `supabase-postgres-best-practices` |
 | **Mobile** | Native/cross-platform mobile | `expo-skills`, `react-native-skills`, `swiftui-agent-skill`, `android-skills` |
 
 > **False-positive suppression:** Wrapper directories (`android/`, `ios/`, `web/`) in Flutter, Expo/RN, Capacitor, and Tauri repos do not trigger unneeded native skills.
