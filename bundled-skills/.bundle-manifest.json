@@ -1,0 +1,107 @@
+{
+  "verification-before-completion": {
+    "profile": "core",
+    "repo": "https://github.com/obra/superpowers.git",
+    "subpath": "skills/verification-before-completion",
+    "commit": "522986d",
+    "bundled_at": "2026-12-20"
+  },
+  "react-best-practices": {
+    "profile": "web",
+    "repo": "https://github.com/vercel-labs/agent-skills.git",
+    "subpath": "skills/react-best-practices",
+    "commit": "18e8440",
+    "bundled_at": "2026-12-20"
+  },
+  "antfu-skills": {
+    "profile": "vue",
+    "repo": "https://github.com/antfu/skills.git",
+    "subpath": "skills/vue",
+    "commit": "33347c7",
+    "bundled_at": "2026-12-20"
+  },
+  "android-skills": {
+    "profile": "android",
+    "repo": "https://github.com/android/skills.git",
+    "subpath": "jetpack-compose/jetpack-compose-performance",
+    "commit": "8e780ad",
+    "bundled_at": "2026-12-20"
+  },
+  "swiftui-agent-skill": {
+    "profile": "ios",
+    "repo": "https://github.com/twostraws/swiftui-agent-skill.git",
+    "subpath": "swiftui-pro",
+    "commit": "f2920b6",
+    "bundled_at": "2026-12-20"
+  },
+  "expo-skills": {
+    "profile": "expo",
+    "repo": "https://github.com/expo/skills.git",
+    "subpath": "plugins/expo/skills/expo-overview",
+    "commit": "759923e",
+    "bundled_at": "2026-12-20"
+  },
+  "react-native-skills": {
+    "profile": "expo",
+    "repo": "https://github.com/vercel-labs/agent-skills.git",
+    "subpath": "skills/react-native-skills",
+    "commit": "18e8440",
+    "bundled_at": "2026-12-20"
+  },
+  "supabase": {
+    "profile": "supabase",
+    "repo": "https://github.com/supabase/agent-skills.git",
+    "subpath": "skills/supabase",
+    "commit": "c9be0e9",
+    "bundled_at": "2026-12-20"
+  },
+  "supabase-postgres-best-practices": {
+    "profile": "supabase",
+    "repo": "https://github.com/supabase/agent-skills.git",
+    "subpath": "skills/supabase-postgres-best-practices",
+    "commit": "c9be0e9",
+    "bundled_at": "2026-12-20"
+  },
+  "differential-review": {
+    "profile": "security",
+    "repo": "https://github.com/trailofbits/skills.git",
+    "subpath": "plugins/differential-review/skills/differential-review",
+    "commit": "c8b8821",
+    "bundled_at": "2026-12-20"
+  },
+  "frontend-design": {
+    "repo": "https://github.com/anthropics/skills.git",
+    "subpath": "skills/frontend-design",
+    "commit": "c82f95b"
+  },
+  "web-design-guidelines": {
+    "repo": "https://github.com/vercel-labs/agent-skills.git",
+    "subpath": "skills/web-design-guidelines",
+    "commit": "18e8440"
+  },
+  "agent-browser": {
+    "repo": "https://github.com/vercel-labs/agent-browser.git",
+    "subpath": "skills/agent-browser",
+    "commit": "04a1760"
+  },
+  "find-skills": {
+    "repo": "https://github.com/vercel-labs/skills.git",
+    "subpath": "skills/find-skills",
+    "commit": "fbf1a44"
+  },
+  "planning-with-files": {
+    "repo": "https://github.com/OthmanAdi/planning-with-files.git",
+    "subpath": ".agents/skills/planning-with-files",
+    "commit": "c4f7d19"
+  },
+  "tdd": {
+    "repo": "https://github.com/mattpocock/skills.git",
+    "subpath": "skills/engineering/tdd",
+    "commit": "6634aff"
+  },
+  "grill-me": {
+    "repo": "https://github.com/mattpocock/skills.git",
+    "subpath": "skills/productivity/grill-me",
+    "commit": "6634aff"
+  }
+}

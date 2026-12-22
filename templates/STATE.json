@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "doc_truth_policy": "git-and-code-override-docs",
+  "last_verified_commit": "",
+  "last_verified_at": "",
+  "branch": "",
+  "active_task": "",
+  "completed_milestones": [],
+  "open_blockers": [],
+  "verify_commands": [],
+  "notes": "Update last_verified_commit only after running fresh verification commands."
+}

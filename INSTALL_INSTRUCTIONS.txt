@@ -1,0 +1,20 @@
+INSTALL AGENTKIT (v2.5.0 — LEAN 2026 STACK · STRICTLY LOCAL & ORGANIZATION-READY) INTO THE CURRENT PROJECT
+
+You are operating inside the user's target project (which may be a shared team/organization Git repository). Complete the full strictly-local installation right now; do NOT just summarize it and do NOT manually copy templates instead of running the installer.
+
+MANDATORY EXECUTION STEPS:
+1. Identify the actual project root by inspecting the current working directory and project manifests (`package.json`, `pubspec.yaml`, `build.gradle*`, `Package.swift`, `.git`, etc.).
+2. If this package was provided as a `.zip` file, extract it to a temporary directory outside the repo first (NEVER leave the extracted installer folder or `.zip` inside the repository).
+3. Run the matching installer script from the extracted package against the project root with `--prune` / `-Prune` so any legacy or over-installed skills are cleaned out:
+   - macOS / Linux / Git Bash:
+     `bash /path/to/extracted/scripts/setup.sh --project . --prune`
+   - Windows PowerShell:
+     `powershell -ExecutionPolicy Bypass -File "C:\path\to\extracted\scripts\setup.ps1" -ProjectRoot . -Prune`
+4. ORGANIZATION-SAFE RULES:
+   - NEVER modify `.gitignore` or any already-tracked team file (including a tracked `AGENTS.md` or existing `core.hooksPath` like `.husky`).
+   - NEVER run `git add`, `commit`, `push`, `pull`, `rebase`, `reset`, `clean`, `deploy`, or migrations.
+5. HARD VERIFICATION GATE (do not report success until verified):
+   - Confirm `.agents/STATE.json`, `.agents/RECENT_STATE.md`, `.agents/docs/`, `.agents/roles/`, `.agents/scripts/`, and `.agents/skills/.installed-manifest.json` exist and are non-empty.
+   - Confirm the `<!-- BEGIN INSTALLED SKILLS -->` table in `AGENTS.md` (or `.agents/LOCAL_AGENTS.md`) lists ONLY the cherry-picked v2.5.0 skills matching this repo's stack.
+   - Confirm `git status --porcelain` shows ZERO newly created agent files (`.agents/`, `.claude/skills/`, `.gemini/skills/`, `.cursor/rules/local-agents.mdc`, local-only `AGENTS.md`) as untracked or modified.
+6. Stop and report: detected project stack, detected coding agents, cherry-picked installed skills (`upstream` vs `bundled`), any pruned skills, seeded `verify_commands`, and confirmation that `git status` is clean for organization push safety.

@@ -1,0 +1,24 @@
+#!/usr/bin/env sh
+# Strictly Local & Organization-Safe Pre-Commit Guard (v2.5)
+# HARD-BLOCKS committing local-only agent files (.agents/, .claude/skills/, .gemini/skills/, .cursor/rules/local-agents.mdc, installer zips, or local-only AGENTS.md).
+
+STAGED="$(git diff --cached --name-only 2>/dev/null || true)"
+[ -z "$STAGED" ] && exit 0
+
+LEAKS="$(printf '%s\n' "$STAGED" | grep -E '^(\.agents/|\.claude/skills/|\.gemini/skills/|\.cursor/rules/local-agents\.mdc$|(agentkit|context-efficient-agent-project-system)-.*\.zip$)' || true)"
+
+if printf '%s\n' "$STAGED" | grep -qx 'AGENTS.md'; then
+  if [ -f ".agents/.local-agents-md" ] && ! git cat-file -e HEAD:AGENTS.md 2>/dev/null; then
+    LEAKS="${LEAKS:+${LEAKS}
+}AGENTS.md (local-only)"
+  fi
+fi
+
+if [ -n "$LEAKS" ]; then
+  echo "PRE-COMMIT BLOCKED (ORG-SAFE GUARD): Strictly local agent files are staged:" >&2
+  printf '%s\n' "$LEAKS" | sed 's/^/  - /' >&2
+  echo "Unstage them with: git reset HEAD -- .agents .claude/skills .gemini/skills .cursor/rules/local-agents.mdc AGENTS.md" >&2
+  exit 1
+fi
+
+exit 0

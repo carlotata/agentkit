@@ -1,0 +1,7 @@
+#!/usr/bin/env sh
+# Auto-regenerates .agents/RECENT_STATE.md after every commit (zero agent tokens, strictly local).
+REPO_ROOT="$(git rev-parse --show-toplevel 2>/dev/null || pwd)"
+if [ -x "$REPO_ROOT/.agents/scripts/refresh-state.sh" ]; then
+  bash "$REPO_ROOT/.agents/scripts/refresh-state.sh" "$REPO_ROOT" >/dev/null 2>&1 || true
+fi
+exit 0
